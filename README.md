@@ -3,7 +3,7 @@
 Analysis code accompanying the manuscript:
 
 > **Beyond accelerated aging: Multi-organ aging imbalance predicts adverse health outcomes**  
-> Yucan Li, Xinming Xu, Yanfei Guo, Xinyi He, Yi Zheng, Chen Suo, Zhenqiu Liu, Ziyu Yuan, Yanfeng Jiang, Kelin Xu\*, Xingdong Chen\*  
+> Yucan Li, Yanfei Guo, Xinming Xu, Xinyi He, Yi Zheng, Chen Suo, Zhenqiu Liu, Ziyu Yuan, Yanfeng Jiang, Kelin Xu\*, Xingdong Chen\*  
 > Preprint: https://doi.org/10.21203/rs.3.rs-11629199/v1
 
 ## Overview
